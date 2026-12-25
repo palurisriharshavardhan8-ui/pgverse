@@ -1,0 +1,31 @@
+{
+  "brand": "PGVERSE",
+  "tagline": "India-first PG, Hostel & Co-Living Operating System",
+  "nav": {
+    "public": "Discover PGs",
+    "ownerApp": "Operator Portal",
+    "residentPortal": "Resident Portal",
+    "superAdmin": "Super Admin",
+    "signIn": "Sign In",
+    "signOut": "Sign Out"
+  },
+  "public": {
+    "heroTitle": "Find verified PGs, hostels & co-living spaces across India",
+    "heroSubtitle": "Transparent rent, clear house rules, instant visit requests, and digital admissions.",
+    "searchPlaceholder": "Search by city, locality, college, or PIN code..."
+  },
+  "auth": {
+    "title": "Sign in to PGVERSE",
+    "email": "Email address",
+    "password": "Password",
+    "submit": "Sign In",
+    "createAccount": "Create Operator Account"
+  },
+  "onboarding": {
+    "title": "Set up your PG Organization",
+    "legalName": "Legal / Business Name",
+    "displayName": "Display Name",
+    "slug": "Public URL Slug",
+    "submit": "Create Organization"
+  }
+}
